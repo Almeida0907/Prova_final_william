@@ -1,5 +1,5 @@
 from django.apps import AppConfig
 
 
-class TransacoesConfig(AppConfig):
-    name = 'transacoes'
+class MetasConfig(AppConfig):
+    name = 'metas'
